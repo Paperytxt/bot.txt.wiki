@@ -42,7 +42,7 @@ if(command === 'money'){
         coins[message.author.id] = {
            coins: 0
         }
-
+}
      message.reply("you have" + coins[message.author.id].coins)
 }
 ```
