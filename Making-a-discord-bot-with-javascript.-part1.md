@@ -28,7 +28,7 @@ bot.on('ready', () => {
     console.log("Bot is online.")
 })
 ```
-at the bottom of your code put 
+below the consts and put
 ```javascript
 bot.login("your-veryepic&token");
 ```
