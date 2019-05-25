@@ -72,8 +72,10 @@ if(message.author.id !== ownerid) return message.reply("sorry you cant do that")
 // guess what this does?
 message.reply("sure thing.")
 }
-});```
+});
+```
 that's it for part 2. in part 3 ill cover JSON databases and how to make a coin system.
+
 finishing product
 ```javascript
 const Discord = require('discord.js');
