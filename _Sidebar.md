@@ -7,3 +7,5 @@ paperys cool sidebar
 ## [Part 2 - Commands]( https://github.com/Paperytxt/bot.txt/wiki/Making-a-discord-bot-with-javascript.-part2 'Discord bot making part 2 - making commands' )
 
 ## [Part 3 - JSONdb]( https://github.com/Paperytxt/bot.txt/wiki/Making-a-discord-bot-with-javascript.-part3 'Discord bot making part 3 - Data Bases using JSON and Coin system ' )
+
+## [Part 4 - Embeds]( https://github.com/Paperytxt/bot.txt/wiki/Making-a-discord-bot-with-javascript.-part4 'Discord bot making part 4 - Embeds ' )
