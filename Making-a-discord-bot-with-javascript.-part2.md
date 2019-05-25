@@ -21,7 +21,7 @@ bot.on("message", async message => {
 const prefix = ">"
   if(message.content.indexOf(prefix) !== 0) return;
 if(message.author.bot) return;
-const args = message.content.slice(prefix.length).trim().split(/ +/g)
+const args = message.content.slice(prefix.length).trim().split(" ")
 const command = args.shift().toLowerCase();
 });
 ```
@@ -31,7 +31,7 @@ bot.on("message", async message => {
 const prefix = ">"
   if(message.content.indexOf(prefix) !== 0) return;
 if(message.author.bot) return;
-const args = message.content.slice(prefix.length).trim().split(/ +/g)
+const args = message.content.slice(prefix.length).trim().split(" ")
 const command = args.shift().toLowerCase();
  if(command === "say") {
 // gives the message a better look, it would look like hello,world but adding this changes it to hello world.
