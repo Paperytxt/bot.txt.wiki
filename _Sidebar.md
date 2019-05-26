@@ -18,4 +18,4 @@ paperys cool sidebar
 
 ***
 
-####  [Part 5 - Commands Extended.]( https://github.com/Paperytxt/bot.txt/wiki/Making-a-discord-bot-with-javascript.-part5 'Discord bot making part 5 - More commands. ' )
+####  [Part 5 - Commands Extended & Pools]( https://github.com/Paperytxt/bot.txt/wiki/Making-a-discord-bot-with-javascript.-part5 'Discord bot making part 5 - More commands & pools ' )
